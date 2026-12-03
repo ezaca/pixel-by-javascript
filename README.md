@@ -1,6 +1,6 @@
 # Pixel by Javascript Playground
 
-Access the \[website](https://github.io/ezaca/pixel-by-javascript/) to write a JavaScript function and return the color of each pixel. Very convenient for SDF testing.
+Access the \[website](https://ezaca.github.io/pixel-by-javascript/) to write a JavaScript function and return the color of each pixel. Very convenient for SDF testing.
 
 Very straightforward.
 
