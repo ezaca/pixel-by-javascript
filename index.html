@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixel Shader Canvas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Pixel Shader Playground</h1>
+    <div class="controls">
+      <span id="status" class="status-msg"></span>
+      <label for="resolution-select">Resolution:</label>
+      <select id="resolution-select">
+        <option value="64">64 x 64</option>
+        <option value="128">128 x 128</option>
+        <option value="256" selected>256 x 256</option>
+        <option value="512">512 x 512</option>
+        <option value="1024">1024 x 1024</option>
+      </select>
+
+      <button id="play-btn" class="btn primary">▶ Play / Render</button>
+      <button id="preset-btn" class="btn secondary">Load Example SDF</button>
+      <button id="reset-btn" class="btn secondary">Reset Code</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="canvas-panel">
+      <div class="canvas-wrapper">
+        <canvas id="render-canvas" width="256" height="256"></canvas>
+        <div id="pixel-tooltip" class="pixel-tooltip"></div>
+      </div>
+      <div class="canvas-info" id="canvas-info">Size: 256 × 256 px</div>
+    </section>
+
+    <section class="editor-panel">
+      <div class="editor-header">
+        <span>JavaScript Pixel Function</span>
+        <span class="editor-hint">Parameters: [x, y] &bull; Returns: [R, G, B, A] (0-255)</span>
+      </div>
+      <textarea id="code-editor" spellcheck="false"></textarea>
+    </section>
+  </main>
+
+  <script src="utils.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
